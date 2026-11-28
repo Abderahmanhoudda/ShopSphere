@@ -210,7 +210,12 @@ test.describe('storefront journeys', () => {
         await page.getByLabel('Stock units').fill('9');
         await page.getByRole('button', { name: 'Create product' }).click();
         await expect(page).toHaveURL(/\/admin\/products$/);
-        await expect(page.getByText('E2E Field Notebook')).toBeVisible();
+        const productRow = page.locator('.table--admin tbody tr').filter({
+            has: page.getByText('E2E Field Notebook', { exact: true }),
+        });
+        await expect(productRow).toHaveCount(1);
+        await expect(productRow).toBeVisible();
+        await expect(productRow.locator('.table-product__name')).toHaveText('E2E Field Notebook');
 
         await page.goto('/admin/orders');
         await expect(page.getByRole('heading', { name: 'Orders' })).toBeVisible();
