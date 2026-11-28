@@ -367,3 +367,7 @@ buttons, steppers, pagination, search, wishlist and toast controls.
 ---
 
 Built as the second major portfolio project, alongside TaskFlow.
+
+## License
+
+No `LICENSE` file is included. Contact the repository owner for reuse terms.

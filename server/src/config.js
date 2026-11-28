@@ -7,20 +7,16 @@ require('dotenv').config();
 
 const NODE_ENV = process.env.NODE_ENV || 'development';
 const IS_PRODUCTION = NODE_ENV === 'production';
-// A fixed fallback exists ONLY for local development and automated tests.
-// Production must supply its own strong secret; there is no safe default.
+// A fixed fallback exists ONLY for automated tests. All real environments
+// must supply their own strong secret; there is no safe default.
+const IS_TEST = NODE_ENV === 'test';
 const DEV_SECRET = 'shopsphere_dev_secret_change_me';
-const JWT_SECRET = process.env.JWT_SECRET || (IS_PRODUCTION ? '' : DEV_SECRET);
+const JWT_SECRET = process.env.JWT_SECRET || (IS_TEST ? DEV_SECRET : '');
 
-if (IS_PRODUCTION && JWT_SECRET.length < 32) {
+if (!IS_TEST && JWT_SECRET.length < 32) {
     throw new Error(
-        '[security] JWT_SECRET must be set to a random value of at least 32 characters in production.'
-    );
-}
-if (!process.env.JWT_SECRET && !IS_PRODUCTION) {
-    console.warn(
-        '[security] JWT_SECRET is not set - using an insecure DEVELOPMENT-ONLY fallback. ' +
-        'Copy server/.env.example to server/.env before any real deployment.'
+        '[security] JWT_SECRET must be set to a random value of at least 32 characters. ' +
+        'Copy server/.env.example to server/.env before running the server.'
     );
 }
 
