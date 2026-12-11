@@ -246,10 +246,13 @@
 /* ---------- Hero ---------- */
 
 .hero {
-    background:
-        radial-gradient(ellipse 60% 80% at 85% 20%, rgba(161, 98, 7, 0.06), transparent 60%),
-        linear-gradient(180deg, #fbfaf8 0%, var(--bg) 100%);
+    background: var(--surface-2);
     border-bottom: 1px solid var(--border);
+    color: var(--ink);
+}
+
+.hero .eyebrow {
+    color: var(--accent);
 }
 
 .hero__grid {
@@ -264,7 +267,7 @@
     font-size: clamp(2.25rem, 5vw, 3.75rem);
     letter-spacing: -0.025em;
     line-height: 1.05;
-    background: linear-gradient(90deg, #000000 0%, #666666 100%);
+    background: linear-gradient(90deg, #1c1917 0%, #6b635b 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -284,6 +287,17 @@
     gap: var(--sp-5);
     flex-wrap: wrap;
     margin-top: var(--sp-5);
+}
+
+.hero .btn--primary {
+    background: var(--accent);
+    color: var(--accent-ink);
+    border-color: var(--accent);
+}
+
+.hero .btn--primary:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
 }
 
 .hero__link {
@@ -331,7 +345,7 @@
 
 .hero__panel {
     position: relative;
-    background: linear-gradient(150deg, #f2efea 0%, #e9e5df 100%);
+    background: linear-gradient(150deg, #efe7da 0%, #e5dac8 100%);
     border: 1px solid var(--border);
     border-radius: var(--radius-xl);
     min-height: 400px;

@@ -1,25 +1,23 @@
 ---
 version: alpha
 name: ShopSphere
-description: Warm-stone gallery storefront design system with Cormorant Garamond editorial headings and IBM Plex Sans UI copy.
+description: Warm Editorial Sand & Terracotta storefront using Poppins typography, #FDFBF7 linen canvas, #F7F3EB warm sand surfaces, and #9A3412 terracotta accent.
 colors:
-  primary: "#a16207"
-  primary-hover: "#854e09"
-  accent-soft: "#fef3c7"
-  accent-gold: "#d9a441"
-  background: "#fafaf9"
-  background-soft: "#fbfaf8"
+  primary: "#9a3412"
+  primary-hover: "#7c2d12"
+  accent-soft: "#ffedd5"
+  accent-emerald: "#047857"
+  background: "#fdfbf7"
+  background-soft: "#f7f3eb"
   surface: "#ffffff"
-  surface-alt: "#f5f5f4"
-  surface-muted: "#efece8"
-  surface-warm: "#f2efea"
-  surface-stone: "#e9e5df"
-  border: "#e7e5e4"
-  border-strong: "#d6d3d1"
+  surface-alt: "#f7f3eb"
+  surface-muted: "#efe7da"
+  surface-dark: "#1c1917"
+  border: "#e7dfd3"
+  border-strong: "#d6cab9"
   ink: "#1c1917"
   ink-soft: "#44403c"
-  ink-mid: "#57534e"
-  text-muted: "#78716c"
+  text-muted: "#57534e"
   ink-dark-surface: "#292524"
   stone-muted: "#a8a29e"
   stone-dim: "#b8b4b0"
@@ -48,13 +46,13 @@ colors:
   violet-tint: "#ddd6fe"
 typography:
   h1:
-    fontFamily: Manrope
+    fontFamily: Poppins
     fontSize: 3.75rem
     fontWeight: 600
     lineHeight: 1.05
     letterSpacing: -0.025em
   h2:
-    fontFamily: Manrope
+    fontFamily: Poppins
     fontSize: 2.25rem
     fontWeight: 600
     lineHeight: 1.11
