@@ -690,9 +690,9 @@
 }
 
 .filter-tab--active {
-    background: var(--ink);
-    border-color: var(--ink);
-    color: #fafaf9;
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
 }
 
 .filter-tab__count {
@@ -705,8 +705,8 @@
 }
 
 .filter-tab--active .filter-tab__count {
-    background: rgba(255, 255, 255, 0.18);
-    color: #fafaf9;
+    background: rgba(5, 46, 22, 0.16);
+    color: var(--accent-ink);
 }
 
 .product-form {

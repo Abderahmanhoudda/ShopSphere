@@ -1,39 +1,39 @@
 /* ShopSphere - design tokens
-   Warm Editorial Sand & Terracotta:
-   linen cream bg, sand surfaces, espresso ink, terracotta accent (#9A3412, 7.2:1 on white). */
+   Obsidian & Emerald Tech:
+   #090D0C canvas, #111614 surfaces, #F8FAFC ink, #10B981 emerald accent (#052E16 ink). */
 
 :root {
     /* Surfaces & text */
-    --bg: #fdfbf7;
-    --surface: #ffffff;
-    --surface-2: #f7f3eb;
-    --surface-3: #efe7da;
-    --ink: #1c1917;
-    --ink-soft: #44403c;
-    --muted: #57534e; /* > 7:1 on --bg */
-    --border: #e7dfd3;
-    --border-strong: #d6cab9;
+    --bg: #090d0c;
+    --surface: #111614;
+    --surface-2: #171d1a;
+    --surface-3: #1e2622;
+    --ink: #f8fafc;
+    --ink-soft: #d1d5db;
+    --muted: #9ca3af; /* > 6.5:1 on --bg */
+    --border: #222b27;
+    --border-strong: #2f3b35;
 
     /* Accent */
-    --accent: #9a3412;
-    --accent-hover: #7c2d12;
-    --accent-soft: #ffedd5;
-    --accent-ink: #ffffff;
+    --accent: #10b981;
+    --accent-hover: #34d399;
+    --accent-soft: rgba(16, 185, 129, 0.14);
+    --accent-ink: #052e16;
 
     /* Semantic */
-    --success: #047857;
-    --success-bg: #d1fae5;
-    --danger: #b91c1c;
-    --danger-hover: #991b1b;
+    --success: #34d399;
+    --success-bg: #dcfce7;
+    --danger: #fca5a5;
+    --danger-hover: #f87171;
     --danger-bg: #fee2e2;
-    --info: #1d4ed8;
+    --info: #60a5fa;
     --info-bg: #dbeafe;
-    --warning: #92400e;
+    --warning: #fbbf24;
     --warning-bg: #fef3c7;
 
     /* Typography — single typeface */
-    --font-display: 'Poppins', system-ui, -apple-system, sans-serif;
-    --font-body: 'Poppins', system-ui, -apple-system, sans-serif;
+    --font-display: 'Geist', system-ui, -apple-system, sans-serif;
+    --font-body: 'Geist', system-ui, -apple-system, sans-serif;
 
     --fs-h1: 3.75rem;
     --fs-h2: 2.25rem;

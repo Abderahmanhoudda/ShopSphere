@@ -1,23 +1,23 @@
 ---
 version: alpha
 name: ShopSphere
-description: Warm Editorial Sand & Terracotta storefront using Poppins typography, #FDFBF7 linen canvas, #F7F3EB warm sand surfaces, and #9A3412 terracotta accent.
+description: Supabase-inspired Obsidian & Emerald Tech storefront using Geist typography, #090D0C/#111614 surfaces, and #10B981/#34D399 emerald accents.
 colors:
-  primary: "#9a3412"
-  primary-hover: "#7c2d12"
-  accent-soft: "#ffedd5"
-  accent-emerald: "#047857"
-  background: "#fdfbf7"
-  background-soft: "#f7f3eb"
-  surface: "#ffffff"
-  surface-alt: "#f7f3eb"
-  surface-muted: "#efe7da"
-  surface-dark: "#1c1917"
-  border: "#e7dfd3"
-  border-strong: "#d6cab9"
-  ink: "#1c1917"
-  ink-soft: "#44403c"
-  text-muted: "#57534e"
+  primary: "#10b981"
+  primary-hover: "#34d399"
+  accent-soft: "#064e3b"
+  accent-emerald: "#34d399"
+  background: "#090d0c"
+  background-soft: "#0e1412"
+  surface: "#111614"
+  surface-alt: "#171d1a"
+  surface-muted: "#1e2622"
+  surface-dark: "#090d0c"
+  border: "#222b27"
+  border-strong: "#2f3b35"
+  ink: "#f8fafc"
+  ink-soft: "#d1d5db"
+  text-muted: "#9ca3af"
   ink-dark-surface: "#292524"
   stone-muted: "#a8a29e"
   stone-dim: "#b8b4b0"
@@ -46,13 +46,13 @@ colors:
   violet-tint: "#ddd6fe"
 typography:
   h1:
-    fontFamily: Poppins
+    fontFamily: Geist
     fontSize: 3.75rem
     fontWeight: 600
     lineHeight: 1.05
     letterSpacing: -0.025em
   h2:
-    fontFamily: Poppins
+    fontFamily: Geist
     fontSize: 2.25rem
     fontWeight: 600
     lineHeight: 1.11
