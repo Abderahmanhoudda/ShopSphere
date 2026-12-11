@@ -27,7 +27,7 @@ export default function AdminLayout() {
                     <Link to="/admin" className="brand brand--admin">
                         <IconStore size={20} className="brand__mark" />
                         <span className="brand__name">ShopSphere</span>
-                        <span className="admin-chip">Admin</span>
+                        <span className="admin-role-label">Admin</span>
                     </Link>
                 </div>
                 <div className="admin-topbar__right">

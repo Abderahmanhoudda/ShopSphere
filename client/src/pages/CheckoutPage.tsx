@@ -131,13 +131,21 @@ export default function CheckoutPage() {
         if (errors[key]) setErrors((e) => ({ ...e, [key]: undefined }));
     };
 
+    const blurField = (key: keyof FormState) => {
+        const nextErrors = validate(form);
+        setErrors((prev) => ({ ...prev, [key]: nextErrors[key] }));
+    };
+
     const submit = async (event: FormEvent) => {
         event.preventDefault();
         const clientErrors = validate(form);
         setErrors(clientErrors);
         setServerError('');
         if (Object.keys(clientErrors).length > 0) {
-            document.querySelector<HTMLElement>('[role="alert"].field-error')?.scrollIntoView({
+            const firstKey = Object.keys(clientErrors)[0];
+            const firstInput = document.getElementById(`co-${firstKey}`);
+            firstInput?.focus();
+            firstInput?.scrollIntoView?.({
                 block: 'center',
                 behavior: 'smooth',
             });
@@ -181,6 +189,7 @@ export default function CheckoutPage() {
                 className="input"
                 value={form[key]}
                 onChange={(e) => setField(key, e.target.value)}
+                onBlur={() => blurField(key)}
                 aria-invalid={errors[key] ? true : undefined}
                 aria-describedby={errors[key] ? `co-${key}-error` : undefined}
                 {...props}

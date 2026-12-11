@@ -57,12 +57,12 @@
     height: 44px;
     display: grid;
     place-items: center;
-    border-radius: 999px;
+    border-radius: var(--radius-full);
     border: 1px solid var(--border);
     background: rgba(255, 255, 255, 0.92);
     color: var(--muted);
     box-shadow: var(--shadow-xs);
-    transition: all var(--speed) var(--ease);
+    transition: color var(--speed) var(--ease), background-color var(--speed) var(--ease), border-color var(--speed) var(--ease), transform var(--speed) var(--ease), box-shadow var(--speed) var(--ease);
 }
 
 .wishlist-toggle:hover {
@@ -86,16 +86,14 @@
 }
 
 .product-card__brand {
-    font-size: 0.7rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
+    font-size: var(--fs-sm);
+    font-weight: 600;
     color: var(--muted);
 }
 
 .product-card__title {
     font-family: var(--font-display);
-    font-size: 1.16rem;
+    font-size: var(--fs-h3);
     font-weight: 600;
     line-height: 1.25;
 }
@@ -114,7 +112,7 @@
 }
 
 .product-card__category {
-    font-size: 0.74rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
 }
 
@@ -152,19 +150,19 @@
     place-items: center;
     width: 52px;
     height: 52px;
-    border-radius: 999px;
+    border-radius: var(--radius-full);
     background: var(--accent-soft);
     color: var(--accent);
     margin-bottom: var(--sp-3);
 }
 
 .auth-card__title {
-    font-size: 1.9rem;
+    font-size: var(--fs-h2);
 }
 
 .auth-card__subtitle {
     color: var(--muted);
-    font-size: 0.9rem;
+    font-size: var(--fs-sm);
     margin-top: 6px;
 }
 
@@ -179,7 +177,7 @@
     background: var(--surface-2);
     border: 1px dashed var(--border-strong);
     border-radius: var(--radius);
-    font-size: 0.82rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
     display: flex;
     flex-wrap: wrap;
@@ -203,7 +201,7 @@
 .auth-card__switch {
     text-align: center;
     margin-top: var(--sp-5);
-    font-size: 0.88rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
 }
 
@@ -232,7 +230,7 @@
     place-items: center;
     width: 68px;
     height: 68px;
-    border-radius: 999px;
+    border-radius: var(--radius-full);
     background: var(--success-bg);
     color: var(--success);
     border: 2px solid #86efac;
@@ -240,7 +238,7 @@
 }
 
 .confirmation__title {
-    font-size: clamp(1.7rem, 4vw, 2.3rem);
+    font-size: clamp(1.25rem, 4vw, 2rem);
     max-width: 24ch;
 }
 
@@ -264,7 +262,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-size: 0.9rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
     padding-bottom: var(--sp-4);
     border-bottom: 1px solid var(--border);
@@ -273,13 +271,13 @@
 
 .confirmation__total {
     font-family: var(--font-display);
-    font-size: 1.7rem;
+    font-size: var(--fs-h2);
     font-weight: 700;
     color: var(--ink);
 }
 
 .confirmation__ship {
-    font-size: 0.83rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
     margin-top: var(--sp-4);
     padding-top: var(--sp-4);
@@ -298,11 +296,11 @@
     display: inline-flex;
     align-items: center;
     gap: 7px;
-    font-size: 0.8rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
     background: var(--surface-2);
     padding: 7px 14px;
-    border-radius: 999px;
+    border-radius: var(--radius-full);
     margin-top: var(--sp-3);
 }
 
@@ -331,7 +329,7 @@
     display: flex;
     align-items: center;
     gap: 11px;
-    font-size: 0.89rem;
+    font-size: var(--fs-sm);
 }
 
 .summary-line img {
@@ -390,7 +388,7 @@
 
 .order-card__id {
     font-family: var(--font-display);
-    font-size: 1.2rem;
+    font-size: var(--fs-h3);
     font-weight: 700;
     color: var(--ink);
 }
@@ -401,7 +399,7 @@
 
 .order-card__date {
     display: block;
-    font-size: 0.8rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
     margin-top: 2px;
 }
@@ -413,14 +411,14 @@
     margin-top: var(--sp-3);
     padding-top: var(--sp-3);
     border-top: 1px solid var(--border);
-    font-size: 0.86rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
 }
 
 .order-card__total {
     font-weight: 700;
     color: var(--ink);
-    font-size: 0.98rem;
+    font-size: var(--fs-body);
 }
 
 .order-card__meta .btn {
@@ -441,7 +439,7 @@
     border: 1px solid var(--border);
     border-radius: var(--radius);
     padding: 11px 16px;
-    font-size: 0.87rem;
+    font-size: var(--fs-sm);
     color: var(--ink-soft);
     margin-bottom: var(--sp-4);
 }
@@ -455,7 +453,7 @@
 
 .order-detail__address {
     font-style: normal;
-    font-size: 0.9rem;
+    font-size: var(--fs-sm);
     line-height: 1.7;
     color: var(--ink-soft);
 }
@@ -464,7 +462,7 @@
     display: flex;
     align-items: center;
     gap: 7px;
-    font-size: 0.79rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
     margin-top: var(--sp-4);
     padding-top: var(--sp-4);
@@ -516,7 +514,7 @@
 
 .wishlist-card__name {
     font-family: var(--font-display);
-    font-size: 1.06rem;
+    font-size: var(--fs-body);
     font-weight: 600;
     line-height: 1.3;
 }
@@ -526,7 +524,7 @@
 }
 
 .wishlist-card__stock {
-    font-size: 0.77rem;
+    font-size: var(--fs-sm);
     color: var(--success);
     font-weight: 500;
 }
@@ -567,27 +565,27 @@
     place-items: center;
     width: 62px;
     height: 62px;
-    border-radius: 999px;
+    border-radius: var(--radius-full);
     background: var(--accent);
     color: #fff;
     font-family: var(--font-display);
-    font-size: 1.4rem;
+    font-size: var(--fs-h3);
     font-weight: 700;
     letter-spacing: 0.02em;
     flex-shrink: 0;
 }
 
 .profile-card__name {
-    font-size: 1.45rem;
+    font-size: var(--fs-h3);
 }
 
 .profile-card__email {
     color: var(--muted);
-    font-size: 0.9rem;
+    font-size: var(--fs-sm);
 }
 
 .profile-card__meta {
-    font-size: 0.79rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
     margin-top: 3px;
 }
@@ -616,7 +614,7 @@
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
     padding: var(--sp-4) var(--sp-5);
-    transition: all var(--speed) var(--ease);
+    transition: color var(--speed) var(--ease), background-color var(--speed) var(--ease), border-color var(--speed) var(--ease), transform var(--speed) var(--ease), box-shadow var(--speed) var(--ease);
 }
 
 .profile-link:hover {
@@ -634,12 +632,12 @@
     display: flex;
     flex-direction: column;
     gap: 2px;
-    font-size: 0.8rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
 }
 
 .profile-link strong {
-    font-size: 0.94rem;
+    font-size: var(--fs-body);
     color: var(--ink);
     font-weight: 600;
 }
@@ -661,7 +659,7 @@
 
 .notfound__code {
     font-family: var(--font-display);
-    font-size: clamp(5rem, 16vw, 9rem);
+    font-size: clamp(2rem, 10vw, 3.5rem);
     font-weight: 700;
     line-height: 1;
     color: var(--accent-soft);
@@ -670,7 +668,7 @@
 }
 
 .notfound__title {
-    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    font-size: clamp(1.25rem, 4vw, 2rem);
     margin-top: var(--sp-3);
 }
 
@@ -714,13 +712,13 @@
     display: flex;
     flex-direction: column;
     gap: 3px;
-    font-size: 0.86rem;
+    font-size: var(--fs-sm);
     color: var(--muted);
 }
 
 .address-card__body strong {
     color: var(--ink);
-    font-size: 0.95rem;
+    font-size: var(--fs-body);
 }
 
 .address-card__default {
@@ -744,7 +742,7 @@
 
 .address-form__title {
     font-family: var(--font-display);
-    font-size: 1.1rem;
+    font-size: var(--fs-h3);
     margin-bottom: var(--sp-4);
 }
 
@@ -759,7 +757,7 @@
     align-items: center;
     gap: var(--sp-2);
     margin-top: var(--sp-4);
-    font-size: 0.86rem;
+    font-size: var(--fs-sm);
     color: var(--ink);
     cursor: pointer;
 }

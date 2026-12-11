@@ -23,7 +23,7 @@ export default function HomePage() {
         try {
             const [cats, feat, newest] = await Promise.all([
                 categoriesApi.list(),
-                productsApi.list({ featured: 1, limit: 6 }),
+                productsApi.list({ featured: 1, limit: 4 }),
                 productsApi.list({ sort: 'newest', limit: 4 }),
             ]);
             setCategories(cats.items);
@@ -52,34 +52,21 @@ export default function HomePage() {
             <section className="hero">
                 <div className="container hero__grid">
                     <div className="hero__copy">
-                        <span className="eyebrow">New season, curated daily</span>
                         <h1 className="hero__title">
-                            Everyday essentials, <em>thoughtfully</em> chosen.
+                            Everyday essentials, thoughtfully chosen.
                         </h1>
                         <p className="hero__subtitle">
-                            ShopSphere brings together electronics, apparel, and home goods in
-                            one calm, quick storefront — built as a full-stack portfolio project
-                            with a completely tested checkout flow.
+                            Electronics, apparel, and home goods in a calm storefront with search,
+                            cart, and a tested demo checkout.
                         </p>
                         <div className="hero__actions">
                             <Link to="/products" className="btn btn--primary btn--large">
                                 Shop the collection <IconArrowRight size={17} />
                             </Link>
-                            <Link to="/products?sort=newest" className="btn btn--ghost btn--large">
+                            <Link to="/products?sort=newest" className="hero__link">
                                 New arrivals
                             </Link>
                         </div>
-                        <ul className="hero__trust" aria-label="Store policies">
-                            <li>
-                                <IconTruck size={17} /> Free shipping over $50
-                            </li>
-                            <li>
-                                <IconLock size={17} /> Secure demo checkout
-                            </li>
-                            <li>
-                                <IconTag size={17} /> Sample catalog data
-                            </li>
-                        </ul>
                     </div>
 
                     <div className="hero__visual" aria-hidden="true">
@@ -95,7 +82,6 @@ export default function HomePage() {
                                     loading={i === 0 ? 'eager' : 'lazy'}
                                 />
                             ))}
-                            <span className="hero__chip">Featured this week</span>
                         </div>
                     </div>
                 </div>
