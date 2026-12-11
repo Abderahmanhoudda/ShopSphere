@@ -261,14 +261,13 @@
 }
 
 .hero__title {
-    font-size: clamp(2rem, 5vw, 3.5rem);
-    letter-spacing: -0.02em;
-    line-height: 1.06;
-}
-
-.hero__title em {
-    font-style: italic;
-    color: var(--accent);
+    font-size: clamp(2.25rem, 5vw, 3.75rem);
+    letter-spacing: -0.025em;
+    line-height: 1.05;
+    background: linear-gradient(90deg, #000000 0%, #666666 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
 }
 
 .hero__subtitle {

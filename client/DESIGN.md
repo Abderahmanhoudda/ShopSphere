@@ -48,32 +48,32 @@ colors:
   violet-tint: "#ddd6fe"
 typography:
   h1:
-    fontFamily: Cormorant Garamond
-    fontSize: 3.5rem
+    fontFamily: Manrope
+    fontSize: 3.75rem
     fontWeight: 600
-    lineHeight: 1.06
-    letterSpacing: -0.02em
+    lineHeight: 1.05
+    letterSpacing: -0.025em
   h2:
-    fontFamily: Cormorant Garamond
-    fontSize: 2rem
+    fontFamily: Manrope
+    fontSize: 2.25rem
     fontWeight: 600
-    lineHeight: 1.16
-    letterSpacing: -0.015em
+    lineHeight: 1.11
+    letterSpacing: -0.02em
   h3:
-    fontFamily: Cormorant Garamond
+    fontFamily: Manrope
     fontSize: 1.25rem
     fontWeight: 600
-    lineHeight: 1.25
+    lineHeight: 1.4
   body-md:
-    fontFamily: IBM Plex Sans
+    fontFamily: Manrope
     fontSize: 1rem
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.5
   body-sm:
-    fontFamily: IBM Plex Sans
+    fontFamily: Manrope
     fontSize: 0.875rem
     fontWeight: 500
-    lineHeight: 1.5
+    lineHeight: 1.43
 rounded:
   xs: 4px
   sm: 6px
@@ -99,7 +99,7 @@ Warm-stone canvas (`#fafaf9`) and pure gallery cards (`#ffffff`) paired with cha
 
 ## Typography
 
-Two families maximum: **Cormorant Garamond** for editorial display headings and **IBM Plex Sans** for navigation, pricing (`tabular-nums`), and form controls.
+Single typeface **Manrope** across Tailwind type scale steps (`14px`, `16px`, `20px`, `36px`, `60px`) with `tabular-nums`, `text-wrap: balance` on headings, and `text-wrap: pretty` on body copy. Light-theme `#000000 -> #666666` text gradient on hero `<h1>`.
 
 ## Components & States
 
