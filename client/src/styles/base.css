@@ -438,9 +438,9 @@ code {
 }
 
 .stock-badge--out {
-    background: var(--surface-3);
-    color: var(--ink);
-    border: 1px solid var(--border-strong);
+    background: #111827;
+    color: #ffffff;
+    border: 1px solid #1f2937;
 }
 
 .stock-badge--low {
@@ -790,8 +790,8 @@ code {
     display: flex;
     align-items: center;
     gap: 12px;
-    background: var(--surface-3);
-    color: var(--ink);
+    background: #111827;
+    color: #f9fafb;
     padding: 12px 14px 12px 16px;
     border-radius: var(--radius);
     border: 1px solid rgba(255, 255, 255, 0.14);

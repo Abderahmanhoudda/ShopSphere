@@ -16,15 +16,15 @@
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(17, 22, 20, 0.92);
-    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
 }
 
 .demo-strip {
-    background: #050807;
-    color: #d1d5db;
-    border-bottom: 1px solid var(--border);
+    background: #111827;
+    color: #f3f4f6;
+    border-bottom: 1px solid #1f2937;
     font-size: var(--fs-sm);
     letter-spacing: 0.04em;
     text-align: center;
@@ -247,15 +247,17 @@
 /* ---------- Hero ---------- */
 
 .hero {
-    background:
-        radial-gradient(ellipse 60% 80% at 85% 20%, rgba(16, 185, 129, 0.12), transparent 60%),
-        var(--bg);
+    background-color: var(--bg);
+    background-image:
+        linear-gradient(to right, rgba(14, 14, 15, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(14, 14, 15, 0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
     border-bottom: 1px solid var(--border);
     color: var(--ink);
 }
 
 .hero .eyebrow {
-    color: #34d399;
+    color: var(--accent);
 }
 
 .hero__grid {
@@ -270,7 +272,7 @@
     font-size: clamp(2.25rem, 5vw, 3.75rem);
     letter-spacing: -0.025em;
     line-height: 1.05;
-    background: linear-gradient(90deg, #ffffff 0%, #9ca3af 100%);
+    background: linear-gradient(90deg, #111827 0%, #4b5563 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -348,7 +350,7 @@
 
 .hero__panel {
     position: relative;
-    background: linear-gradient(150deg, #111614 0%, #171d1a 100%);
+    background: linear-gradient(150deg, #ffffff 0%, #eae9e6 100%);
     border: 1px solid var(--border);
     border-radius: var(--radius-xl);
     min-height: 400px;
@@ -505,11 +507,10 @@
 /* ---------- Value props ---------- */
 
 .value-props {
-    background: #050807;
-    color: var(--ink-soft);
+    background: #111827;
+    color: #e5e7eb;
     padding-block: var(--sp-7);
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
+    border: none;
 }
 
 .value-props__grid {
@@ -559,9 +560,9 @@
     gap: var(--sp-4);
     height: 58px;
     padding-inline: var(--sp-5);
-    background: #050807;
-    color: var(--ink);
-    border-bottom: 1px solid var(--border);
+    background: #111827;
+    color: #f9fafb;
+    border-bottom: 1px solid #1f2937;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -575,7 +576,7 @@
 .admin-role-label {
     font-size: var(--fs-sm);
     font-weight: 600;
-    color: var(--accent-hover);
+    color: #a5b4fc;
 }
 
 .admin-topbar__right {

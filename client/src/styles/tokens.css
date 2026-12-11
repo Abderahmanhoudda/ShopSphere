@@ -1,34 +1,34 @@
 /* ShopSphere - design tokens
-   Obsidian & Emerald Tech:
-   #090D0C canvas, #111614 surfaces, #F8FAFC ink, #10B981 emerald accent (#052E16 ink). */
+   X-sourced Light Flagship (@disarto_max Elsa style):
+   #F5F5F7 canvas, #FFFFFF cards, #0E0E0F obsidian ink & pill CTAs. */
 
 :root {
     /* Surfaces & text */
-    --bg: #090d0c;
-    --surface: #111614;
-    --surface-2: #171d1a;
-    --surface-3: #1e2622;
-    --ink: #f8fafc;
-    --ink-soft: #d1d5db;
-    --muted: #9ca3af; /* > 6.5:1 on --bg */
-    --border: #222b27;
-    --border-strong: #2f3b35;
+    --bg: #f5f5f7;
+    --surface: #ffffff;
+    --surface-2: #eae9e6;
+    --surface-3: #e4e4e7;
+    --ink: #0e0e0f;
+    --ink-soft: #2c2c2c;
+    --muted: #52525b; /* > 7:1 on --bg */
+    --border: #e5e5e7;
+    --border-strong: #c3c3c4;
 
     /* Accent */
-    --accent: #10b981;
-    --accent-hover: #34d399;
-    --accent-soft: rgba(16, 185, 129, 0.14);
-    --accent-ink: #052e16;
+    --accent: #0e0e0f;
+    --accent-hover: #2c2c2c;
+    --accent-soft: #eae9e6;
+    --accent-ink: #ffffff;
 
     /* Semantic */
-    --success: #34d399;
+    --success: #047857;
     --success-bg: #dcfce7;
-    --danger: #fca5a5;
-    --danger-hover: #f87171;
+    --danger: #b91c1c;
+    --danger-hover: #991b1b;
     --danger-bg: #fee2e2;
-    --info: #60a5fa;
+    --info: #1d4ed8;
     --info-bg: #dbeafe;
-    --warning: #fbbf24;
+    --warning: #92400e;
     --warning-bg: #fef3c7;
 
     /* Typography — single typeface */
